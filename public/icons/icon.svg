@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MOVA">
+  <rect width="64" height="64" rx="16" fill="#16203B" />
+  <path d="M16 46V18l12 13 12-13v28" fill="none" stroke="#FBF7F1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M47 46V24" stroke="#E4654F" stroke-width="5" stroke-linecap="round" />
+  <circle cx="47" cy="17" r="3.4" fill="#E4654F" />
+</svg>

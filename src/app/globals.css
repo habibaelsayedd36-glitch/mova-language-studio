@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #141c35;
+  --color-ink-soft: #454d6b;
+  --color-ink-muted: #6d7490;
+  --color-ivory: #fbf7f1;
+  --color-ivory-deep: #f3ecdf;
+  --color-lavender: #7d6bd0;
+  --color-lavender-deep: #5b4aae;
+  --color-lavender-soft: #eae4fa;
+  --color-powder: #d8e9f4;
+  --color-powder-deep: #8fb9d3;
+  --color-coral: #e4654f;
+  --color-coral-soft: #fbdcd4;
+  --color-teal: #1c8a7e;
+  --color-teal-soft: #d3ebe6;
+  --color-navy: #16203b;
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Hoefler Text", Georgia, serif;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-arabic: "Noto Naskh Arabic", "Segoe UI", "Geeza Pro", "Arial", sans-serif;
+  --font-cjk: "Hiragino Sans", "Yu Gothic", "Noto Sans CJK SC", "Malgun Gothic", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+[dir="rtl"] body {
+  font-family: var(--font-arabic);
+}
+
+::selection {
+  background: var(--color-lavender-soft);
+  color: var(--color-ink);
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.015em;
+}
+
+.mova-card {
+  background: #fffdfa;
+  border: 1px solid rgba(20, 28, 53, 0.08);
+  border-radius: 1.35rem;
+  box-shadow: 0 1px 2px rgba(20, 28, 53, 0.04), 0 18px 40px -32px rgba(20, 28, 53, 0.35);
+}
+
+.mova-card-flat {
+  background: rgba(255, 253, 250, 0.72);
+  border: 1px solid rgba(20, 28, 53, 0.08);
+  border-radius: 1.25rem;
+}
+
+.mova-hero {
+  background:
+    radial-gradient(1100px 520px at 88% -10%, rgba(125, 107, 208, 0.2), transparent 62%),
+    radial-gradient(800px 480px at 6% 110%, rgba(28, 138, 126, 0.14), transparent 60%),
+    linear-gradient(180deg, #fbf7f1 0%, #f7f0e6 100%);
+}
+
+.mova-shell {
+  background:
+    radial-gradient(900px 420px at 100% 0%, rgba(216, 233, 244, 0.55), transparent 60%),
+    radial-gradient(700px 400px at 0% 100%, rgba(234, 228, 250, 0.5), transparent 60%),
+    #fbf7f1;
+}
+
+.mova-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(20, 28, 53, 0.1);
+  padding: 0.28rem 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-soft);
+  background: rgba(255, 253, 250, 0.85);
+}
+
+.mova-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.7rem 1.25rem;
+  transition: transform 160ms ease, box-shadow 160ms ease, background-color 160ms ease, opacity 160ms ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.mova-btn:focus-visible {
+  outline: 2px solid var(--color-lavender);
+  outline-offset: 2px;
+}
+
+.mova-btn-primary {
+  background: var(--color-navy);
+  color: #fffaf3;
+  box-shadow: 0 12px 26px -16px rgba(20, 28, 53, 0.85);
+}
+
+.mova-btn-primary:hover {
+  background: #1f2b4d;
+  transform: translateY(-1px);
+}
+
+.mova-btn-coral {
+  background: var(--color-coral);
+  color: #fff8f4;
+  box-shadow: 0 12px 26px -16px rgba(228, 101, 79, 0.9);
+}
+
+.mova-btn-coral:hover {
+  background: #d85a45;
+  transform: translateY(-1px);
+}
+
+.mova-btn-ghost {
+  background: transparent;
+  color: var(--color-ink);
+  border: 1px solid rgba(20, 28, 53, 0.14);
+}
+
+.mova-btn-ghost:hover {
+  background: rgba(20, 28, 53, 0.04);
+}
+
+.mova-btn-soft {
+  background: var(--color-lavender-soft);
+  color: var(--color-lavender-deep);
+}
+
+.mova-input {
+  width: 100%;
+  border-radius: 0.9rem;
+  border: 1px solid rgba(20, 28, 53, 0.16);
+  background: #fffdfa;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.92rem;
+  color: var(--color-ink);
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.mova-input:focus {
+  outline: none;
+  border-color: var(--color-lavender);
+  box-shadow: 0 0 0 3px rgba(125, 107, 208, 0.16);
+}
+
+.mova-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  margin-bottom: 0.35rem;
+}
+
+.mova-link {
+  color: var(--color-lavender-deep);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.mova-link:hover {
+  color: var(--color-coral);
+}
+
+.mova-scroll::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.mova-scroll::-webkit-scrollbar-thumb {
+  background: rgba(20, 28, 53, 0.16);
+  border-radius: 999px;
+}
+
+@keyframes mova-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: mova-fade-up 560ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes mova-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.float-slow {
+  animation: mova-float 7s ease-in-out infinite;
+}
+
+.mova-rule {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(20, 28, 53, 0.12), transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .float-slow {
+    animation: none;
+  }
+}
