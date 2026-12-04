@@ -96,7 +96,7 @@ export default async function LandingPage() {
 
           <div className="fade-up relative">
             <div className="relative overflow-hidden rounded-[1.8rem] border border-ink/10 shadow-[0_30px_80px_-50px_rgba(20,28,53,0.65)]">
-              <Image src="/hero-cinematic.jpg" alt="The MOVA learning salon at golden hour" width={900} height={700} className="h-full w-full object-cover" priority />
+              <Image src="/illustrations/mova-hero.svg" alt="The MOVA learning salon at golden hour" width={900} height={700} className="h-full w-full object-cover" priority />
               <div className="absolute inset-x-3 bottom-3 rounded-2xl border border-white/50 bg-ivory/90 p-3 backdrop-blur">
                 <div className="flex items-center gap-2.5">
                   <div className="flex -space-x-2 rtl:space-x-reverse">
